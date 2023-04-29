@@ -46,4 +46,4 @@ This is a list of all versions of Serious Engine 1, including official, third-pa
 - [`sultim-t/Serious-Engine-Vk`](https://github.com/sultim-t/Serious-Engine-Vk) - Fork that includes support for Vulkan rendering API.
   - [`sultim-t/Serious-Engine-RT`](https://github.com/sultim-t/Serious-Engine-RT) - Unofficial source port of "The First Encounter" that introduces rendering using ray tracing technology.
 - [`TwilightWingsStudio/SSE-Legacy`](https://github.com/TwilightWingsStudio/SSE-Legacy) - Obsolete fork used in an unofficial project called "Serious Sam Evolution (Legacy Version)".
-- [`TwilightWingsStudio/SSE`](https://gitlab.com/TwilightWingsStudio/SSE/SuperProject) - Unofficial source port of "The Second Encounter" called "Serious Sam Evolution".
+- [`TwilightWingsStudio/SSE`](https://gitlab.com/TwilightWingsStudio/SSE/SuperProject) - Unofficial source port of "The Second Encounter" called "Serious Sam Evolution". Supports 64-bit Windows operating systems and includes limited support for resources from games on various versions of 1.50 engine.
