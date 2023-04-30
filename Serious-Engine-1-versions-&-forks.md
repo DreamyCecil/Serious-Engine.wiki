@@ -33,7 +33,7 @@ List of engine versions evolving from `1.05fe`. Latest actual version for "The S
 
 # Third-party version tree
 
-List of third-party engine forks of `1.50`.
+List of third-party engine forks of either `1.50` or `b1.50`.
 
 - `abz` - Engine fork used in "Alpha Black Zero".
   - `ec` - Minor update of the engine used in "EuroCops".
