@@ -56,7 +56,7 @@ List of notable forks of `Croteam-official/Serious-Engine`.
 
 - [`aarcangeli/Serious-Sam-Android`](https://github.com/aarcangeli/Serious-Sam-Android) - Abandoned fork that makes the engine compatible with Android.
   - [`Skyrimus/Serious-Sam-Android`](https://github.com/Skyrimus/Serious-Sam-Android) - Unofficial source ports of "The First Encounter" and "The Second Encounter" that run on Android.
-- [`DreamyCecil/Serious-Engine`](https://github.com/DreamyCecil/Serious-Engine) - Fork with quality-of-life improvements and fixes to the code and project files. Supports 64-bit Windows operating systems.
+- [`DreamyCecil/Serious-Engine`](https://github.com/DreamyCecil/Serious-Engine) - Fork with quality-of-life improvements and fixes to the code and project files[.](https://i.kym-cdn.com/photos/images/original/001/510/176/e33.jpg) Supports 64-bit Windows operating systems.
 - [`icculus/Serious-Engine`](https://github.com/icculus/Serious-Engine) - Fork that makes the engine compatible with Linux operating systems.
   - [`ptitSeb/Serious-Engine`](https://github.com/ptitSeb/Serious-Engine) - Fork that ports the engine to OpenPandora and also improves Linux support.
   - [`tx00100xt/SeriousSamClassic`](https://github.com/tx00100xt/SeriousSamClassic) - Unofficial source ports of "The First Encounter" and "The Second Encounter" that run on Windows and Linux operating systems. Includes source ports of some mods.
