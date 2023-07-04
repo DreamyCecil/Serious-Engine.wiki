@@ -2,7 +2,7 @@ This is a list of user-made entity packs for Serious Engine 1, more specifically
 
 Entity packs are extensions to the base game that add new entity class types for use on custom levels for classic Serious Sam games.
 
-They are different from mods in a way that they can be distributed as standalone modules or bundled with maps & mappacks that utilize them. They can also be used in mods if the entities can be used independently from vanilla entities (such as `CPlayer`, `CEnemyBase` etc.) to provide maximum compatibility with other user-made content.
+They are different from mods in a way that they can be distributed as standalone modules or bundled with maps & mappacks that utilize them. They can also be used in mods if the pack can be used independently from vanilla entities (such as `CPlayer`, `CEnemyBase` etc.) to provide maximum compatibility with other user-made content.
 
 # Entity packs
 Most notable entity packs in an alphabetical order.
