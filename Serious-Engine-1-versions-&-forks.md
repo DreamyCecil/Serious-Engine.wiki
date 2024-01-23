@@ -4,7 +4,7 @@ This is a list of all versions of Serious Engine 1, including official, third-pa
 
 List of engine versions from the very beginning.
 
-- `itf` - Engine (under the name "S-Cape 3D" at the time) used in the initial project called "In The Flesh" around 1996-1998. No publicly available builds.
+- `itf` - Engine (initially called "S-Cape 3D") used in the initial project called "In The Flesh" around 1996-1998. No publicly available builds.
   - `alpha` - Engine used in so-called "Serious Sam Alpha". The only publicly available build using this engine is called "Evaluation version for Croteam_Test" from 2000.
     - `pb1` - Engine used in "Public Test 1". Major changes but still functionally close to the "Alpha" version.
       - `pb2` - Engine used in "Public Test 2". Major changes, moving the engine closer to release version of "The First Encounter".
