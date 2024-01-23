@@ -4,7 +4,7 @@ This is a list of all versions of Serious Engine 1, including official, third-pa
 
 List of engine versions from the very beginning.
 
-- `itf` - Engine used in the initial project called "In The Flesh" around 1996-1998. No publicly available builds.
+- `itf` - Engine (under the name "S-Cape 3D" at the time) used in the initial project called "In The Flesh" around 1996-1998. No publicly available builds.
   - `alpha` - Engine used in so-called "Serious Sam Alpha". The only publicly available build using this engine is called "Evaluation version for Croteam_Test" from 2000.
     - `pb1` - Engine used in "Public Test 1". Major changes but still functionally close to the "Alpha" version.
       - `pb2` - Engine used in "Public Test 2". Major changes, moving the engine closer to release version of "The First Encounter".
@@ -33,7 +33,7 @@ List of engine versions evolving from `1.05fe`. Latest actual version for "The S
 
 # Third-party version tree
 
-List of third-party engine forks of either `1.50` or `b1.50`.
+List of third-party engine forks of either `1.50` or `b1.50` (most likely).
 
 - `abz` - Engine fork used in "Alpha Black Zero".
   - `ec` - Minor update of the engine used in "EuroCops".
@@ -55,7 +55,7 @@ List of engine versions evolving from `1.07se`. Latest actual version for 1.10 i
 List of notable forks of `Croteam-official/Serious-Engine`.
 
 - [`aarcangeli/Serious-Sam-Android`](https://github.com/aarcangeli/Serious-Sam-Android) - Abandoned fork that makes the engine compatible with Android.
-  - [`Skyrimus/Serious-Sam-Android`](https://github.com/Skyrimus/Serious-Sam-Android) - Unofficial source ports of "The First Encounter" and "The Second Encounter" that run on Android.
+  - [`Skyrimus/Serious-Sam-Android`](https://github.com/Skyrimus/Serious-Sam-Android) - Source ports of "The First Encounter" and "The Second Encounter" that run on Android.
 - [`DreamyCecil/Serious-Engine`](https://github.com/DreamyCecil/Serious-Engine) - Fork with quality-of-life improvements and fixes to the code and project files[.](https://i.kym-cdn.com/photos/images/original/001/510/176/e33.jpg) Supports 64-bit Windows operating systems.
 - [`icculus/Serious-Engine`](https://github.com/icculus/Serious-Engine) - Fork that makes the engine compatible with Linux operating systems.
   - [`ptitSeb/Serious-Engine`](https://github.com/ptitSeb/Serious-Engine) - Fork that ports the engine to OpenPandora and also improves Linux support.
@@ -64,4 +64,4 @@ List of notable forks of `Croteam-official/Serious-Engine`.
 - [`sultim-t/Serious-Engine-Vk`](https://github.com/sultim-t/Serious-Engine-Vk) - Fork that includes support for Vulkan rendering API.
   - [`sultim-t/Serious-Engine-RT`](https://github.com/sultim-t/Serious-Engine-RT) - Unofficial source port of "The First Encounter" that introduces rendering using ray tracing technology.
 - [`TwilightWingsStudio/SSE-Legacy`](https://github.com/TwilightWingsStudio/SSE-Legacy) - Obsolete fork used in an unofficial project called "Serious Sam Evolution (Legacy Version)".
-- [`TwilightWingsStudio/SSE`](https://gitlab.com/TwilightWingsStudio/SSE/SuperProject) - Unofficial source port of "The Second Encounter" called "Serious Sam Evolution". Supports 64-bit Windows operating systems and includes limited support for resources from games on various versions of 1.50 engine.
+- [`TwilightWingsStudio/SSE`](https://gitlab.com/TwilightWingsStudio/SSE/SuperProject) - Abandoned source port of "The Second Encounter" called "Serious Sam Evolution". Supports 64-bit Windows operating systems and includes limited support for resources from games on various versions of 1.50 engine.
