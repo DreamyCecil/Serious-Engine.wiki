@@ -18,8 +18,8 @@ List of engine versions evolving from `pb21`. Latest actual version for "The Fir
   - `1.02fe` - Small patch for "The First Encounter".
     - `1.03fe` - 1.03 patch was never actually released for "The First Encounter", and it was instead skipped in favor of 1.04 for unknown reasons.
       - `carnivores` - Engine fork used in "Carnivores: Cityscape" with most changes related to its gameplay mechanics. The only game to ever run on a version that no official Serious Sam game runs on.
-    - `1.04fe` - Major patch for "The First Encounter".
-      - `1.05fe` - Major and final patch for "The First Encounter". Includes Direct3D support.
+      - `1.04fe` - Major patch for "The First Encounter".
+        - `1.05fe` - Major and final patch for "The First Encounter". Includes Direct3D support.
 
 # Serious Sam: The Second Encounter version tree
 
