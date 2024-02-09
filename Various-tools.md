@@ -7,7 +7,7 @@ Tools for working with levels and world files.
 
 | Name | Author | Description | Compatibility | Download | Sources |
 | --- | --- | --- | --- | --- | --- |
-| AutoGro | CAD Creations | Classic utility with interface for packing multiple world files from SE1 games in GRO packages ready for distribution. | Classics (TFE, TSE) | [Direct download](https://www.serioussite.ru/load/0-0-0-195-20) | [SeriousSite.ru page](https://www.serioussite.ru/load/0-0-0-195-20) |
+| AutoGRO | CAD Creations | Classic utility with interface for packing multiple world files from SE1 games in GRO packages ready for distribution. | Classics (TFE, TSE) | [Direct download](https://www.serioussite.ru/load/0-0-0-195-20) | [SeriousSite.ru page](https://www.serioussite.ru/load/0-0-0-195-20) |
 | AutoGro 2018 | Asdolg | Software for automatically scanning resource files and packing all related assets into a single GRO package. | Serious Engine 2+ | [Latest release](https://github.com/AsdolgTheMaker/AutoGro2018/releases/latest) | [Source code](https://github.com/AsdolgTheMaker/AutoGro2018) |
 | Dreamy GRO | Dreamy Cecil | Simple console utility for packing multiple world files from SE1 games in GRO packages ready for distribution. | Classics (TFE, TSE, Revolution) | [Latest release](https://github.com/DreamyCecil/DreamyGRO/releases/latest) | [Source code](https://github.com/DreamyCecil/DreamyGRO) |
 | Improved SED1 | SeriousAlexej | Serious Editor with many improvements and quality-of-life features. | Classic TSE 1.07/1.10 | [Latest release](https://github.com/SeriousAlexej/Serious-Engine/releases/latest) | [Source code](https://github.com/SeriousAlexej/Serious-Engine) |
