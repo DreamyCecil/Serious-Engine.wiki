@@ -40,8 +40,8 @@ Tools for working with texture files.
 
 | Name | Author | Description | Compatibility | Download | Sources |
 | --- | --- | --- | --- | --- | --- |
-| SS1TexConverter | prefetcher | Converter of TEX files from classic Serious Sam games into widely supported image formats. | Serious Engine 1 | [Latest release](https://github.com/purifetchi/SS1TexConverter/releases/latest) | [Source code](https://github.com/purifetchi/SS1TexConverter) |
 | SE2+ Tex converter | other1 | Converter of TEX files from games on Serious Engine 2 and newer into TGA format. | Serious Engine 2+ | [Google Drive](https://drive.google.com/file/d/1utyp3Tk3N8hzYTDabwSM-zIc10guFruR/view), [Direct download](https://www.serioussite.ru/load/0-0-0-3204-20) | [SeriousSite.ru page](https://www.serioussite.ru/load/konvertor_tex_tekstur_prjamikom_v_tga/25-1-0-3204) |
+| SS1TexConverter | prefetcher | Converter of TEX files from classic Serious Sam games into widely supported image formats. | Serious Engine 1 | [Latest release](https://github.com/purifetchi/SS1TexConverter/releases/latest) | [Source code](https://github.com/purifetchi/SS1TexConverter) |
 
 # Other
 Various other tools.
