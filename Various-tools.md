@@ -25,7 +25,7 @@ Tools for working with 3D models and meshes.
 # Programming
 Tools and code for easier creation of mods for Serious Engine 1.
 
-**See also:** [Serious Engine 1 versions & forks](https://github.com/DreamyCecil/Serious-Engine/wiki/Serious-Engine-1-versions-&-forks)
+**See also:** [Serious Engine 1 versions & forks](https://github.com/DreamyCecil/Serious-Engine/wiki/Serious-Engine-1-versions-&-forks#110-forks)
 
 | Name | Author | Description | Compatibility | Links |
 | --- | --- | --- | --- | --- |
