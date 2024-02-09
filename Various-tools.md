@@ -7,6 +7,8 @@ Tools for working with levels and world files.
 
 | Name | Author | Description | Compatibility | Download | Sources |
 | --- | --- | --- | --- | --- | --- |
+| AutoGro | CAD Creations | Classic utility with interface for packing multiple world files from SE1 games in GRO packages ready for distribution. | Classics (TFE, TSE) | [Direct download](https://www.serioussite.ru/load/0-0-0-195-20) | [SeriousSite.ru page](https://www.serioussite.ru/load/0-0-0-195-20) |
+| AutoGro 2018 | Asdolg | Software for automatically scanning resource files and packing all related assets into a single GRO package. | Serious Engine 2+ | [Latest release](https://github.com/AsdolgTheMaker/AutoGro2018/releases/latest) | [Source code](https://github.com/AsdolgTheMaker/AutoGro2018) |
 | Dreamy GRO | Dreamy Cecil | Simple console utility for packing multiple world files from SE1 games in GRO packages ready for distribution. | Classics (TFE, TSE, Revolution) | [Latest release](https://github.com/DreamyCecil/DreamyGRO/releases/latest) | [Source code](https://github.com/DreamyCecil/DreamyGRO) |
 | Improved SED1 | SeriousAlexej | Serious Editor with many improvements and quality-of-life features. | Classic TSE 1.07/1.10 | [Latest release](https://github.com/SeriousAlexej/Serious-Engine/releases/latest) | [Source code](https://github.com/SeriousAlexej/Serious-Engine) |
 
@@ -30,7 +32,7 @@ Tools and code for easier creation of mods for Serious Engine 1.
 | Entity Class Compiler | Dreamy Cecil | Improved and extended ECC utility from SE1 made specifically for [this mod SDK](https://github.com/DreamyCecil/SE1-ModSDK). | Serious Engine 1 | [Repository](https://github.com/DreamyCecil/SE1-ECC) |
 | ES file support for the IntelliJ Platform | aarcangeli | Plugin for IntelliJ based products that provide an easier way to edit ES files. | Serious Engine 1 | [Repository](https://github.com/aarcangeli/ES-intellij-plugin) |
 | Example Entities Library | Dreamy Cecil | Base for creating custom entity packs with some example code. | 1.05, 1.07, 1.10 | [Repository](https://github.com/DreamyCecil/SE1-ExampleEntitiesLib) |
-| Mod SDK for modern IDEs | Dreamy Cecil | Combined SDK for TFE and TSE mods on different versions of Serious Engine 1 | 1.05, 1.07, 1.10, Revolution | [Repository](https://github.com/DreamyCecil/SE1-ModSDK) |
+| Mod SDK for modern IDEs | Dreamy Cecil | Combined SDK for Visual Studio 2010 and newer for making TFE and TSE mods under different versions of Serious Engine 1. | 1.05, 1.07, 1.10, Revolution | [Repository](https://github.com/DreamyCecil/SE1-ModSDK) |
 
 # Textures
 Tools for working with texture files.
@@ -38,6 +40,7 @@ Tools for working with texture files.
 | Name | Author | Description | Compatibility | Download | Sources |
 | --- | --- | --- | --- | --- | --- |
 | SS1TexConverter | prefetcher | Converter of TEX files from classic Serious Sam games into widely supported image formats. | Serious Engine 1 | [Latest release](https://github.com/purifetchi/SS1TexConverter/releases/latest) | [Source code](https://github.com/purifetchi/SS1TexConverter) |
+| Tex converter for SE2+ | Andrey | Converter of TEX files from games on Serious Engine 2 and newer into TGA format. | Serious Engine 2+ | [Direct download](https://www.serioussite.ru/load/0-0-0-195-20) | [SeriousSite.ru page](https://www.serioussite.ru/load/konvertor_tex_tekstur_prjamikom_v_tga/25-1-0-3204) |
 
 # Other
 Various other tools.
