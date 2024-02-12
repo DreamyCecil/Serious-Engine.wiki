@@ -33,6 +33,7 @@ Tools and code for easier creation of mods for Serious Engine 1.
 | ES file support for the IntelliJ Platform | aarcangeli | Plugin for IntelliJ based products that provide an easier way to edit ES files. | Serious Engine 1 | [Repository](https://github.com/aarcangeli/ES-intellij-plugin) |
 | Example Entities Library | Dreamy Cecil | Base for creating custom entity packs with some example code. | 1.05, 1.07, 1.10 | [Repository](https://github.com/DreamyCecil/SE1-ExampleEntitiesLib) |
 | Mod SDK for modern IDEs | Dreamy Cecil | Combined SDK for Visual Studio 2010 and newer for making TFE and TSE mods under different versions of Serious Engine 1. | 1.05, 1.07, 1.10, Revolution | [Repository](https://github.com/DreamyCecil/SE1-ModSDK) |
+| SE1 Injector | Dreamy Cecil | Simple injector of own code into SE1 games that works by replacing specific game libraries with it. | Serious Engine 1 | [Repository](https://github.com/DreamyCecil/SE1-Injector) |
 | Visual C++ 6.0 | Microsoft | Portable version of the old IDE for original Serious Engine 1 SDKs. | Serious Engine 1 | [Repository](https://github.com/itsmattkc/MSVC600) |
 
 # Textures
