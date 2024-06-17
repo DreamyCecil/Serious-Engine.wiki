@@ -57,12 +57,16 @@ List of notable forks of `Croteam-official/Serious-Engine`.
 
 - [`aarcangeli/Serious-Sam-Android`](https://github.com/aarcangeli/Serious-Sam-Android) - Abandoned fork that makes the engine compatible with Android.
   - [`Skyrimus/Serious-Sam-Android`](https://github.com/Skyrimus/Serious-Sam-Android) - Source ports of "The First Encounter" and "The Second Encounter" that run on Android.
+    > *This fork is most notable for having newer releases with more features.*
 - [`DreamyCecil/Serious-Engine`](https://github.com/DreamyCecil/Serious-Engine) - Fork with quality-of-life improvements and fixes to the code and project files[.](https://i.kym-cdn.com/photos/images/original/001/510/176/e33.jpg) Supports 64-bit Windows operating systems.
 - [`icculus/Serious-Engine`](https://github.com/icculus/Serious-Engine) - Fork that makes the engine compatible with Linux operating systems.
+  > *This fork is most notable for laying groundwork for cross-platform support and implementing Simple DirectMedia Layer into the engine's ecosystem.*
   - [`ptitSeb/Serious-Engine`](https://github.com/ptitSeb/Serious-Engine) - Fork that ports the engine to OpenPandora and also improves Linux support.
-  - [`tx00100xt/SeriousSamClassic`](https://github.com/tx00100xt/SeriousSamClassic) - Unofficial source ports of "The First Encounter" and "The Second Encounter" that run on Windows and Linux operating systems. Includes source ports of some mods.
 - [`SeriousAlexej/Serious-Engine`](https://github.com/SeriousAlexej/Serious-Engine) - Fork that improves editing tools that are compatible with files used primarily by 1.07 engine.
 - [`sultim-t/Serious-Engine-Vk`](https://github.com/sultim-t/Serious-Engine-Vk) - Fork that includes support for Vulkan rendering API.
   - [`sultim-t/Serious-Engine-RT`](https://github.com/sultim-t/Serious-Engine-RT) - Unofficial source port of "The First Encounter" that introduces rendering using ray tracing technology.
+    > *This fork is most notable for completely rewriting rendering pipeline of the engine that relies heavily on modern graphics cards, which has never been done before.*
 - [`TwilightWingsStudio/SSE-Legacy`](https://github.com/TwilightWingsStudio/SSE-Legacy) - Obsolete fork used in an unofficial project called "Serious Sam Evolution (Legacy Version)".
+  > *This fork is most notable for implementing interesting features and ideas that could be backported into a mod for TSE 1.07.*
 - [`TwilightWingsStudio/SSE`](https://gitlab.com/TwilightWingsStudio/SSE/SuperProject) - Abandoned source port of "The Second Encounter" called "Serious Sam Evolution". Supports 64-bit Windows operating systems and includes limited support for resources from games on various versions of 1.50 engine.
+  > *This fork is most notable for implemeting a lot of interesting, experimental and quality-of-life features, albeit heavily untested and unfinished.*
