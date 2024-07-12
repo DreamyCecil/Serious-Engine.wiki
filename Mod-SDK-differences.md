@@ -1,6 +1,6 @@
 A simple guide that documents key differences between this fork's `EntitiesMP` & `GameMP` projects and `Entities(MP)` & `Game(MP)` from old Serious Sam SDKs (primarily for TFE 1.05 and TSE 1.05 & 1.07) that may be helpful when porting old mods onto this engine fork.
 
-# EntitiesMP
+# Important differences
 
 > All instances of `(CWorld *)_pShell->GetINDEX("pwoCurrentWorld")` are replaced with a direct `_pwoCurrentWorld` pointer that's imported from the engine.
 - `EntitiesMP/Brushes/WorldBase.es`
@@ -8,25 +8,23 @@ A simple guide that documents key differences between this fork's `EntitiesMP` &
 > `CTFileName` is being serialized in streams using `CTStream::WriteFileName()` and `CTStream::ReadFileName()` methods instead of `<<` and `>>` operators because there's no distinction between `CTString` and `CTFileName` classes anymore.
 - `EntitiesMP/Common/Common.cpp`
 
+> `ReadFromText_t()` method takes a new third argument to specify whether or not it's supposed to read a filename string for differentiating logic between `CTString` and `CTFileName` classes.
+- `GameMP/CompMessage.cpp`
+
+> `CTString::Data()` and `CTString::ConstData()` methods are used instead of `CTString::str_String` or implicit conversions `CTString` -> `char *`/`const char *` (if even applicable).
+- As many files as you can find
+- Easily replaceable by doing "Replace all" on all files with `ConstData()` -> `str_String` and then `Data()` -> `str_String` (case sensitive).
+
+# Less important differences
+
+> `strupr()` is replaced with `_strupr()` for consistency with the engine code.
+- `GameMP/LoadingHook.cpp`
+
 > All instances of `ByteSwap()` are replaced with `ByteSwap32()`.
 - `EntitiesMP/Common/Particles.cpp`
 
 > `CShader::GetDesc()` method is being used for returning a reference to `ShaderDesc` class instead of filling a local variable using `CShader::GetShaderDesc()`.
 - `EntitiesMP/GruntSka.es`
-
-# GameMP
-
-> `ReadFromText_t()` method takes a new third argument to specify whether or not it's supposed to read a filename string for differentiating logic between `CTString` and `CTFileName` classes.
-- `GameMP/CompMessage.cpp`
-
-> `strupr()` is replaced with `_strupr()` for consistency with the engine code.
-- `GameMP/LoadingHook.cpp`
-
-# Both projects
-
-> `CTString::Data()` and `CTString::ConstData()` methods are used instead of `CTString::str_String` or implicit conversions `CTString` -> `char *`/`const char *` (if even applicable).
-- As many files as you can find
-- Easily replaceable by doing "Replace all" on all files with `ConstData()` -> `str_String` and then `Data()` -> `str_String` (case sensitive).
 
 > `#if SE1_WIN` and `#if SE1_UNIX` (and similar) preprocessor checks are being used instead of `#ifdef _MSC_VER` and `#ifdef PLATFORM_UNIX` (and similar) for determining the current platform.
 - `EntitiesMP/StdH/StdH.h`
