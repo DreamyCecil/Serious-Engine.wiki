@@ -8,6 +8,9 @@ A simple guide that documents key differences between this fork's `EntitiesMP` &
 > `CTFileName` is being serialized in streams using `CTStream::WriteFileName()` and `CTStream::ReadFileName()` methods instead of `<<` and `>>` operators because there's no distinction between `CTString` and `CTFileName` classes anymore.
 - `EntitiesMP/Common/Common.cpp`
 
+> `CPlayer::m_tmInvisibility` and `CPlayer::m_tmInvisibilityMax` are accessed as `const FLOAT *` instead of `TIME *` to retrieve powerup timers in arrays.
+- `EntitiesMP/Common/HUD.cpp`
+
 > `ReadFromText_t()` method takes a new third argument to specify whether or not it's supposed to read a filename string for differentiating logic between `CTString` and `CTFileName` classes.
 - `GameMP/CompMessage.cpp`
 
