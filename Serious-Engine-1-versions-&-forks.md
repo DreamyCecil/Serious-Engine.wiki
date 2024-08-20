@@ -60,7 +60,7 @@ List of notable forks of `Croteam-official/Serious-Engine`.
     > *This fork is most notable for having newer releases with more features.*
 - [`icculus/Serious-Engine`](https://github.com/icculus/Serious-Engine) - Fork that makes the engine compatible with Linux operating systems.
   > *This fork is most notable for laying groundwork for cross-platform support and implementing Simple DirectMedia Layer into the engine's ecosystem.*
-  - [fgsfdsfgs/Serious-Engine](https://github.com/fgsfdsfgs/Serious-Engine) - Source ports of "The First Encounter" and "The Second Encounter" that run on Nintendo Switch.
+  - [`fgsfdsfgs/Serious-Engine`](https://github.com/fgsfdsfgs/Serious-Engine) - Source ports of "The First Encounter" and "The Second Encounter" that run on Nintendo Switch.
   - [`ptitSeb/Serious-Engine`](https://github.com/ptitSeb/Serious-Engine) - Fork that ports the engine to OpenPandora and also improves Linux support.
 - [`SeriousAlexej/Serious-Engine`](https://github.com/SeriousAlexej/Serious-Engine) - Fork that improves editing tools that are compatible with files used primarily by 1.07 engine.
 - [`sultim-t/Serious-Engine-Vk`](https://github.com/sultim-t/Serious-Engine-Vk) - Fork that includes support for Vulkan rendering API.
