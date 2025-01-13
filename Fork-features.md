@@ -27,3 +27,4 @@ https://github.com/DreamyCecil/Serious-Engine/releases
   - Ability to mount content of installed classics builds (TFE, TSE) without the need to copy their files.
   - Ability to mount extra content in a form of GRO packages from any folder on disk.
 - Improved game controller support.
+- Optional DarkPlaces master server (dpmaster) support instead of GameSpy emulation.
