@@ -4,10 +4,10 @@ A more thorough breakdown of every single change in the source code can be found
 https://github.com/DreamyCecil/Serious-Engine/releases
 
 # Platform support
-- Linux support - can be built under Linux-based operating systems using GCC.
-- Native 64-bit support - can be built exclusively under 64-bit versions of Windows and Linux-based operating systems in addition to 32-bit versions.
-- Static building - ability to build engine sources with static linking, resulting in single executable files under the `Bin/` directory.
-- Visual Studio 2010 support - the oldest supported IDE for Windows platforms.
+- **Linux support** - can be built under Linux-based operating systems using GCC.
+- **Native 64-bit support** - can be built exclusively under 64-bit versions of Windows and Linux-based operating systems in addition to 32-bit versions.
+- **Static building** - ability to build engine sources with static linking, resulting in single executable files under the `Bin/` directory.
+- **Visual Studio 2010 support** - the oldest supported IDE for Windows platforms.
 
 # Widescreen support
 - Proper support of non-4:3 resolutions.
@@ -21,7 +21,7 @@ https://github.com/DreamyCecil/Serious-Engine/releases
 - Countless bug fixes.
 
 # Miscellaneous features
-- All logs are stored under the `Logs/` directory instead of the root game directory. 
+- All logs are stored under the `Temp/Logs/` directory instead of the root game directory. 
 - All user data is stored under the `UserData/` directory instead of being spread out across multiple directories.
 - Game mounting.
   - Ability to mount content of installed classics builds (TFE, TSE) without the need to copy their files.
