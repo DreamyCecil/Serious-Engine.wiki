@@ -3,24 +3,26 @@ A list of features that differentiate this fork from classic Serious Sam games (
 A more thorough breakdown of every single change in the source code can be found under every snapshot here:  
 https://github.com/DreamyCecil/Serious-Engine/releases
 
-# Platform support
+# New features
+
+## Platform support
 - **Linux support** - can be built under Linux-based operating systems using GCC.
 - **Native 64-bit support** - can be built exclusively under 64-bit versions of Windows and Linux-based operating systems in addition to 32-bit versions.
 - **Static building** - ability to build engine sources with static linking, resulting in single executable files under the `Bin/` directory.
 - **Visual Studio 2010 support** - the oldest supported IDE for Windows platforms.
 
-# Widescreen support
+## Widescreen support
 - Proper support of non-4:3 resolutions.
 - Fixed vertical FOV across every resolution.
 - List of new resolutions in video options of the game.
 
-# Other source code changes
+## Other source code changes
 - Ability to toggle many global features via a common header with macro switches.
   - Native [SDL](https://www.libsdl.org/) support and access under every platform.
   - Optional [GLEW](https://glew.sourceforge.net/) support instead of direct OpenGL access (currently only under Windows).
 - Countless bug fixes.
 
-# Miscellaneous features
+## Miscellaneous features
 - All logs are stored under the `Temp/Logs/` directory instead of the root game directory. 
 - All user data is stored under the `UserData/` directory instead of being spread out across multiple directories.
 - Game mounting.
@@ -28,3 +30,9 @@ https://github.com/DreamyCecil/Serious-Engine/releases
   - Ability to mount extra content in a form of GRO packages from any folder on disk.
 - Improved game controller support.
 - Optional DarkPlaces master server (dpmaster) support instead of GameSpy emulation.
+
+# Currently unsupported
+- Cross-platform play between Windows and Linux.
+- Ability to launch unmodified levels from games other than **Serious Sam: The Second Encounter**.
+- Compilation using [Clang](https://clang.llvm.org/).
+- Compilation under Windows using CMake project files.
