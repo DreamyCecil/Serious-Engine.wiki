@@ -30,8 +30,8 @@ A simple guide that documents key differences between this fork's `EntitiesMP` &
 - `GameMP/LoadingHook.cpp`
 
 > The game now directly links the `GameMP` library. It uses the exported `_pGame` pointer instead of managing its own via dynamically created `CGame` class using `GAME_Create()` method.
-> `GameMP/Game.cpp`
-> `GameMP/Game.h`
+- `GameMP/Game.cpp`
+- `GameMP/Game.h`
 
 # Less important differences
 
