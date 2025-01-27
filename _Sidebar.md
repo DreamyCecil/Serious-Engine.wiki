@@ -11,6 +11,10 @@ Pages that list various community-made tools for games on different versions of 
 
 ### [Asset plugins for Blender](Asset-plugins-for-Blender)
 ### [Serious Engine 1 entity packs](Serious-Engine-1-entity-packs)
+### [Serious Engine 1 Quality of Life](Serious-Engine-1-QoL)
+- [All games](Serious-Engine-1-QoL#All-games)
+- [The First Encounter](Serious-Engine-1-QoL#The-First-Encounter)
+- [The Second Encounter](Serious-Engine-1-QoL#The-Second-Encounter)
 ### [Serious Engine 1 versions & forks](Serious-Engine-1-versions-&-forks)
 - [Development versions](Serious-Engine-1-versions-&-forks#development-version-tree)
 - [TFE versions](Serious-Engine-1-versions-&-forks#serious-sam-the-first-encounter-version-tree)
