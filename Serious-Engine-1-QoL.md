@@ -40,7 +40,7 @@ QoL improvements for **Serious Sam: The First Encounter**.
 QoL improvements for **Serious Sam: The Second Encounter**.
 
 ## > [Improved Serious Editor and Serious Modeler](https://github.com/SeriousAlexej/Serious-Engine/releases) <
-Enhanced version of engine tools running on Serious Engine 1.10 but compatible worlds and assets from 1.07 (except for [entity packs](Serious-Engine-1-entity-packs) and mods with custom DLL files).
+Enhanced version of engine tools running on Serious Engine 1.10 but compatible with world files and assets from 1.07 (except for [entity packs](Serious-Engine-1-entity-packs) and mods with custom DLL files).
 
 **How to install (portable):**
 1. Download an archive from the latest release that starts with `SeriousEngine-portable.For.vanilla.1.07`.
