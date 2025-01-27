@@ -27,10 +27,10 @@ A fan-made patch for the latest versions of both games, compatible with servers 
 **How to install:**
 - Follow installation instructions at the end of a specific release.
 
-# TFE
+# The First Encounter
 QoL improvements for **Serious Sam: The First Encounter**.
 
-# TSE
+# The Second Encounter
 QoL improvements for **Serious Sam: The Second Encounter**.
 
 ## > [Improved Serious Editor and Serious Modeler](https://github.com/SeriousAlexej/Serious-Engine/releases) <
