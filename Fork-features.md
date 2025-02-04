@@ -18,7 +18,7 @@ https://github.com/DreamyCecil/Serious-Engine/releases
 
 ## Other source code changes
 - Ability to toggle many global features via a common header with macro switches.
-  - Native [SDL](https://www.libsdl.org/) support and access under every platform.
+  - Native [SDL3](https://www.libsdl.org/) support and access under every platform.
   - Optional [GLEW](https://glew.sourceforge.net/) support instead of direct OpenGL access (currently only under Windows).
 - Countless bug fixes.
 
@@ -30,6 +30,7 @@ https://github.com/DreamyCecil/Serious-Engine/releases
   - Ability to mount extra content in a form of GRO packages from any folder on disk.
 - Improved game controller support.
 - Optional DarkPlaces master server (dpmaster) support instead of GameSpy emulation.
+- Restored EAX reverb effects via cross-platform support of [OpenAL Soft](https://www.openal-soft.org/).
 
 # Currently unsupported
 - Cross-platform play between Windows and Linux.
