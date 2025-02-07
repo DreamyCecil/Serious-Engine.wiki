@@ -35,5 +35,6 @@ https://github.com/DreamyCecil/Serious-Engine/releases
 # Currently unsupported
 - Cross-platform play between Windows and Linux.
 - Ability to launch unmodified levels from games other than **Serious Sam: The Second Encounter**.
+- Direct3D graphics in 64-bit builds.
 - Compilation using [Clang](https://clang.llvm.org/).
 - Compilation under Windows using CMake project files.
