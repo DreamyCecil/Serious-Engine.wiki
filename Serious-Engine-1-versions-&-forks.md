@@ -14,7 +14,7 @@ List of engine versions from the very beginning.
 
 List of engine versions evolving from `pb21`. Latest actual version for "The First Encounter" is `1.05fe`.
 
-- `1.00fe` - Official release of "The First Encounter".
+- `1.00fe` - Official release of "The First Encounter". This version has received extra patches 1.00a, 1.00b & 1.00c with very minor changes.
   - `1.02fe` - Small patch for "The First Encounter".
     - `1.03fe` - 1.03 patch has never actually been released for "The First Encounter" for unknown reasons.
       - `1.04fe` - Major patch for "The First Encounter".
