@@ -47,7 +47,7 @@ List of third-party engine forks of either `1.50` or `b1.50` (most likely).
 
 List of engine versions evolving from `1.07se`. Latest actual version for 1.10 is `Croteam-official/Serious-Engine`.
 
-- `1.10` - Semi-official version of the 1.07 engine adapted for more modern systems. Developed by "Scratch" - a [Seriously!](https://seriouszone.com/) user and a Croteam intern around 2010-2012. No publicly available builds, however the SDK with compiled engine binaries have been distributed directly by Scratch.
+- `1.10` - Semi-official version of the 1.07 engine adapted for more modern systems. Developed by "Scratch" - a [Seriously!](https://seriouszone.com/) user and a Croteam intern around 2010-2012. No publicly available builds, however the SDK with compiled engine binaries have been distributed directly by Scratch. Notable for making engine tools (e.g. Serious Editor) work under 64-bit versions of Windows and replacing licensed "GameSpy" code with a self-made "GameAgent" system.
   - `revolution` - Engine used in "Serious Sam: Revolution" developed by the Alligator Pit team with Scratch as the project lead. No publicly available SDK. Has many iterations of the engine over the years of updating Revolution. Most notable engine versions are `AP_3381` (last Early Access version from 2016) and `1.03` (latest version from 2020).
   - [`Croteam-official/Serious-Engine`](https://github.com/Croteam-official/Serious-Engine) - Official open-source release of Serious Engine 1. Commonly known as "1.10" instead of the semi-official version that it initially evolved from.
 
