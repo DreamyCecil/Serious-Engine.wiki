@@ -11,6 +11,15 @@ An archive will official localization files for translating the game text and au
 **How to install:**
 - Follow installation instructions at the end of the README or on a specific release.
 
+## > [NoCD patches](https://dreamycecil.itch.io/small-projects#download) <
+Patched executable files for starting any version of the game from 1.00 to b1.50 without needing a CD.
+
+**How to install:**
+1. Download an archive from "NoCD Patches for Classics".
+2. Open the archive and enter the folder with the desired game.
+3. Drag the included `Bin` folder from the archive into your game folder.
+4. Enter this `Bin` folder and use the appropriate executable for launching the game, depending on the currently installed game version.
+
 ## > [Serious Sam Classics Patch](https://github.com/SamClassicPatch) <
 A fan-made patch for the latest versions of both games, compatible with servers and custom content for vanilla games.
 
