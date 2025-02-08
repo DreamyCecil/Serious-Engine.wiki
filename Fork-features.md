@@ -19,6 +19,7 @@ https://github.com/DreamyCecil/Serious-Engine/releases
 ## Other source code changes
 - Ability to toggle many global features via a common header with macro switches.
   - Native [SDL3](https://www.libsdl.org/) support and access under every platform.
+  - Optional [OpenAL Soft](https://www.openal-soft.org/) support under every platform instead of obsolete WaveOut and DirectSound.
   - Optional [GLEW](https://glew.sourceforge.net/) support instead of direct OpenGL access (currently only under Windows).
 - Countless bug fixes.
 
