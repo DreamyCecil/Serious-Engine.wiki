@@ -24,8 +24,8 @@ https://github.com/DreamyCecil/Serious-Engine/releases
 - Countless bug fixes.
 
 ## Miscellaneous features
-- All logs are stored under the `Temp/Logs/` directory instead of the root game directory. 
-- All user data is stored under the `UserData/` directory instead of being spread out across multiple directories.
+- All crash dumps and logs are stored under `Temp/CrashReports/` and `Temp/Logs/` subdirectories respectively instead of the root game directory. 
+- All user data is stored under the `UserData/` subdirectory instead of being spread out across multiple directories.
 - Game mounting.
   - Ability to mount content of installed classics builds (TFE, TSE) without the need to copy their files.
   - Ability to mount extra content in a form of GRO packages from any folder on disk.
