@@ -29,7 +29,7 @@ https://github.com/DreamyCecil/Serious-Engine/releases
 - Game mounting.
   - Ability to mount content of installed classics builds (TFE, TSE) without the need to copy their files.
   - Ability to mount extra content in a form of GRO packages from any folder on disk.
-- Reworked timer logic that now relies on integer-based ticks instead of seconds as float values for all kinds of time-based tasks (bye-bye, slowdown bug!).
+- Reworked timer logic for all kinds of time-based tasks that now relies on integer-based ticks (bye-bye, slowdown bug!).
 - Improved game controller support.
 - Multi-mice support that distinguishes input from different mouse devices per local player in split screen.
 - Optional DarkPlaces master server (dpmaster) support instead of GameSpy emulation.
