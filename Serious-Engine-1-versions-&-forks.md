@@ -1,36 +1,39 @@
 This is a list of all versions of Serious Engine 1, including official, third-party and user-made forks under each specific version.
 
+Official versions are listed one after another and any forks of the versions are listed underneath specific versions with additional indentation, including official forks that are branching into multiple different versions (such as `1.50` and `b1.50` from `1.07`).
+
 # Development version tree
 
 List of engine versions from the very beginning.
 
 - `itf` - Engine (initially called "S-Cape 3D") used in the initial project called "In The Flesh" around 1996-1998. No publicly available builds.
-  - `alpha` - Engine used in so-called "Serious Sam Alpha". The only publicly available build using this engine is called "Evaluation version for Croteam_Test" from 2000.
-    - `pb1` - Engine used in "Public Test 1". Major changes but still functionally close to the "Alpha" version.
-      - `pb2` - Engine used in "Public Test 2". Major changes, moving the engine closer to release version of "The First Encounter".
-        - `pb21` - Engine used in "Public Test 2.1". Very insignificant changes.
+- `alpha` - Engine used in so-called "Serious Sam Alpha". The only publicly available build using this engine is called "Evaluation version for Croteam_Test" from 2000.
+- `internal-010` - Engine used in an early internal version known as "Internal Test 0.10" that was a crucial step in transitioning from the "Alpha" stage to the "TFE" stage.
+- `pb1` - Engine used in "Public Test 1". Major changes but still functionally close to the "Alpha" version.
+- `pb2` - Engine used in "Public Test 2". Major changes, moving the engine closer to release version of "The First Encounter".
+- `pb21` - Engine used in "Public Test 2.1". Very insignificant changes.
 
 # Serious Sam: The First Encounter version tree
 
 List of engine versions evolving from `pb21`. Latest actual version for "The First Encounter" is `1.05fe`.
 
 - `1.00fe` - Official release of "The First Encounter". This version has received extra patches 1.00a, 1.00b & 1.00c with very minor changes.
-  - `1.02fe` - Small patch for "The First Encounter".
-    - `1.03fe` - 1.03 patch has never actually been released for "The First Encounter" for unknown reasons.
-      - `1.04fe` - Major patch for "The First Encounter".
-        - `1.05fe` - Major and final patch for "The First Encounter". Includes Direct3D support.
-      - `carnivores` - Engine fork used in "Carnivores: Cityscape" with most changes related to its gameplay mechanics. The only game to ever run on a version that no official Serious Sam game runs on.
+- `1.02fe` - Small patch for "The First Encounter".
+- `1.03fe` - 1.03 patch has never actually been released for "The First Encounter" for unknown reasons.
+  - `carnivores` - Engine fork used in "Carnivores: Cityscape" with most changes related to its gameplay mechanics. The only game to ever run on a version that no official Serious Sam game runs on.
+- `1.04fe` - Major patch for "The First Encounter".
+- `1.05fe` - Major and final patch for "The First Encounter". Includes Direct3D support.
 
 # Serious Sam: The Second Encounter version tree
 
 List of engine versions evolving from `1.05fe`. Latest actual version for "The Second Encounter" is `1.07se`.
 
 - `1.05se` - Official release of "The Second Encounter". Minimal internal changes since "The First Encounter".
-  - `1.07se` - Major patch for "The Second Encounter". Includes usable models with skeletal animations, new terrain system, updated netcode.
-    - `1.50` - Engine used in "Serious Sam Xbox" from 2002. Includes finalized skeletal animations, revamped terrain system introduced in 1.07, netcode remade from scratch, updated sound engine and many other changes.
-    - `b1.50` - Beta version of a major update for "The Second Encounter" with most 1.50 features backported onto 1.07.
-    - `bh03` - Engine fork used in "Bird Hunter 2003".
-      - `dh03` - Minor update of the engine used in "Deer Hunter 2003".
+- `1.07se` - Major patch for "The Second Encounter". Includes usable models with skeletal animations, new terrain system, updated netcode.
+  - `bh03` - Engine fork used in "Bird Hunter 2003".
+    - `dh03` - Minor update of the engine used in "Deer Hunter 2003".
+  - `1.50` - Engine used in "Serious Sam Xbox" from 2002. Includes finalized skeletal animations, revamped terrain system introduced in 1.07, netcode remade from scratch, updated sound engine and many other changes.
+  - `b1.50` - Beta version of a major update for "The Second Encounter" with most 1.50 features backported onto 1.07.
 
 # Third-party version tree
 
