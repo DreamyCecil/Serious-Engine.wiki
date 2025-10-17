@@ -1,4 +1,4 @@
-A simple guide that documents key differences between this fork's `EntitiesMP` & `GameMP` projects and `Entities(MP)` & `Game(MP)` from old Serious Sam SDKs (primarily for TFE 1.05 and TSE 1.05 & 1.07) that may be helpful when porting old mods onto this engine fork.
+A simple guide that documents key differences between this fork's `EntitiesMP` & `GameMP` projects and `Entities`/`EntitiesMP` & `Game`/`GameMP` projects from old Serious Sam SDKs (primarily for TFE and TSE on engine versions 1.05 & 1.07) that may be helpful when porting old mods onto this engine fork.
 
 # Important differences
 
